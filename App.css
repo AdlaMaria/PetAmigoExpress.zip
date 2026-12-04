@@ -1,0 +1,17 @@
+/* Ajustes leves por cima do Bootstrap */
+body {
+  background-color: #f7f5f0;
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover { transform: none; }
+}
